@@ -1,0 +1,3 @@
+[![Springfield Furnace Repair](https://user-images.githubusercontent.com/103169277/162165428-40d84fb9-9b7e-4bd1-a21e-d49e29a4676a.JPG)](https://drhvacinc.com/hvac-springfield-va/furnace-repair/)
+
+Over time, ball bearings can develop wear and tear. They can also sustain damage if they’re installed incorrectly. The key sign of a problem with your blower bearings is a scraping sound coming from your furnace, contact **[Springfield Furnace Repair](https://drhvacinc.com/hvac-springfield-va/furnace-repair/)** specialist right away so they can replace your bearings.
